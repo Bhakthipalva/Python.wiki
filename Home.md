@@ -9,32 +9,42 @@ the interpreter.
 python
   
 print(4)
+
 4
+
 If you are not sure what type a value has, the interpreter can tell you.
   
 type('Hello, World!')
+
 <class 'str'>
 
   type(17)
+
 <class 'int'>
+
 Not surprisingly, strings belong to the type str and integers belong to the type
 int. Less obviously, numbers with a decimal point belong to a type called float,
 because these numbers are represented in a format called floating point.
 
   type(3.2)
+
 <class 'float'>
  
  type('17')
+
 <class 'str'>
  
  type('3.2')
+
 <class 'str'>
+
 They’re strings.
 When you type a large integer, you might be tempted to use commas between
 groups of three digits, as in 1,000,000. This is not a legal integer in Python, but it
 is legal:
  
  print(1,000,000)
+
 1 0 0
 Well, that’s not what we expected at all! Python interprets 1,000,000 as a commaseparated sequence of integers, which it prints with spaces between.
 This is the first example we have seen of a semantic error: the code runs without
